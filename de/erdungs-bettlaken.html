@@ -607,6 +607,7 @@
 .lang-switch a:hover{color:#29B6F6}
 </style>
     <script defer src="/attribution.js?v=1"></script>
+    <script defer src="/cesta.js?v=1"></script>
 <script defer src="/consent.js?v=2"></script>
 <style id="VT-TEXTADJUST">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>
 <style id="VT-CRISIS-MOBILE">@media(max-width:768px){#crisisViz{height:390px!important}.crisis-body{left:50%!important;height:74%!important;top:46%!important}.crisis-chip{top:0.7rem!important;right:0.7rem!important;font-size:0.5rem!important;padding:0.28rem 0.55rem!important;white-space:nowrap}.crisis-legend{white-space:normal!important;flex-wrap:wrap;justify-content:center;gap:0.5rem 1.1rem!important;bottom:0.7rem!important;width:calc(100% - 1.4rem)}}</style>
@@ -989,7 +990,7 @@
     <div class="vt-carousel">
       <button class="vt-nav vt-prev" aria-label="Zurück">&#8592;</button>
       <button class="vt-nav vt-next" aria-label="Weiter">&#8594;</button>
-      <div class="vt-grid" data-vt-drift>
+      <div class="vt-grid" data-vt-drift tabindex="0" role="region" aria-label="Kundenstimmen">
       <div class="vt-video">
         <div class="vt-video-badge">Erdungslaken</div>
         <video src="../testimonio-sabanas-de.mp4#t=0.001" playsinline preload="metadata"></video>
@@ -1089,6 +1090,94 @@
 </section>
 <!-- VT-TESTIMONIOS:end -->
 
+<!-- VT-ATLAS:start -->
+<section class="vatlas" id="cuerpo-grounding" style="--n:5" aria-labelledby="cuerpo-grounding-h2" data-embed-src="/cuerpo-bioelectrico/?embed=1&modo=grounding">
+<style>
+.vatlas{position:relative;background:var(--bg,#070b10);color:var(--text,#e8f4f8)}
+.vatlas-head{max-width:760px;margin:0 auto;padding:6rem 1.5rem 2rem;text-align:center}
+.vatlas-label{font:600 .72rem/1 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#00BCD4);margin-bottom:1rem}
+.vatlas-head h2{font:600 clamp(1.7rem,4vw,2.6rem)/1.15 'Space Grotesk',sans-serif;margin:0 0 1rem}
+.vatlas-head p{color:var(--text2,#9fb4bd);line-height:1.6;margin:0}
+.vatlas-track{position:relative}
+.vatlas.is-live .vatlas-track{height:calc(var(--n) * 85vh);height:calc(var(--n) * 85svh)}
+.vatlas-sticky{position:sticky;top:80px;height:calc(100vh - 80px);height:calc(100svh - 80px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:1rem;padding:0 clamp(1rem,4vw,4rem);overflow:hidden}
+.vatlas-stage{position:relative;height:min(80svh,780px);border-radius:18px;overflow:hidden;background:#070b10;border:1px solid rgba(72,202,228,.14)}
+.vatlas-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .6s cubic-bezier(.23,1,.32,1)}
+.vatlas.is-ready .vatlas-stage iframe{opacity:1}
+.vatlas-loading{position:absolute;inset:0;display:grid;place-items:center;font:500 .8rem 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(72,202,228,.7);transition:opacity .4s}
+.vatlas.is-ready .vatlas-loading{opacity:0;pointer-events:none}
+.vatlas-cards{position:relative;min-height:34rem}
+.vatlas-card{position:absolute;inset:0 0 auto 0;padding:1.6rem 1.6rem 1.4rem;border-radius:16px;background:rgba(10,16,22,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(72,202,228,.2);opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .45s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1)}
+.vatlas-card.is-active{opacity:1;transform:none;pointer-events:auto}
+.vatlas-card .vatlas-step{font:600 .7rem 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#00BCD4)}
+.vatlas-card h3{font:600 1.35rem/1.2 'Space Grotesk',sans-serif;margin:.5rem 0 .8rem}
+.vatlas-card p{margin:0 0 .7rem;line-height:1.55;font-size:.95rem;color:var(--text,#e8f4f8)}
+.vatlas-card .vatlas-cite{font-size:.76rem;line-height:1.5;color:var(--text2,#9fb4bd)}.vatlas-card .vatlas-cite a{text-decoration:none;border-bottom:1px solid rgba(79,195,247,.35)}.vatlas-card .vatlas-note{font-size:.84rem;line-height:1.5;color:var(--text2,#9fb4bd);border-top:1px solid rgba(255,255,255,.08);padding-top:.65rem;margin:.75rem 0 0}.vatlas-card .vatlas-vip{border-top:1px solid rgba(255,255,255,.08);padding-top:.7rem;margin:.75rem 0 0;font-size:.88rem;color:var(--text,#e8f4f8)}
+
+.vatlas-card a{color:var(--cyan2,#4FC3F7)}
+.vatlas-dots{position:absolute;left:0;right:0;top:calc(34rem + .6rem);display:flex;gap:.5rem}
+.vatlas-dots i{width:26px;height:3px;border-radius:2px;background:rgba(255,255,255,.14);transition:background .3s,width .45s cubic-bezier(.23,1,.32,1)}
+.vatlas-dots i.is-active{background:var(--cyan,#00BCD4);width:46px}
+.vatlas-foot{max-width:760px;margin:0 auto;padding:1.5rem 1.5rem 5rem;text-align:center;font-size:.8rem;line-height:1.6;color:var(--text2,#9fb4bd)}
+.vatlas-foot a{color:var(--cyan2,#4FC3F7)}
+/* sin JS / sin scroll-jacking: tarjetas apiladas, sin iframe */
+.vatlas:not(.is-live) .vatlas-sticky{display:block;height:auto;padding:0 1.5rem}
+.vatlas:not(.is-live) .vatlas-stage{display:none}
+.vatlas:not(.is-live) .vatlas-cards{min-height:0;display:grid;gap:1rem;max-width:760px;margin:0 auto}
+.vatlas:not(.is-live) .vatlas-card{position:static;opacity:1;transform:none;pointer-events:auto}
+.vatlas:not(.is-live) .vatlas-dots{display:none}
+@media (max-width:860px){
+ /* cabecera fija (~80px) + barra de compra fija (~70px) de la ficha: la tarjeta larga hace scroll dentro en vez de cortarse */
+ .vatlas-sticky{top:80px;height:calc(100vh - 150px);height:calc(100svh - 150px);grid-template-columns:1fr;grid-template-rows:minmax(0,22svh) minmax(0,1fr);align-content:start;padding:.6rem 1rem 0;gap:.6rem}
+ .vatlas-stage{height:22svh}
+ .vatlas-cards{min-height:0;height:100%}
+ .vatlas-card{max-height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:.9rem 1rem .8rem}
+ .vatlas-dots{display:none}
+ .vatlas-card h3{font-size:1.05rem;margin:.3rem 0 .45rem}
+ .vatlas-card p{font-size:.78rem;line-height:1.4;margin-bottom:.4rem}.vatlas-card .vatlas-note,.vatlas-card .vatlas-vip{font-size:.74rem;margin-top:.45rem;padding-top:.4rem}
+ .vatlas-card .vatlas-vip{margin-top:.55rem;padding-top:.55rem;font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){.vatlas-card,.vatlas-dots i,.vatlas-stage iframe{transition:none}}
+</style>
+  <div class="vatlas-head"><div class="vatlas-label">Erdung (Grounding) · Laken mit Silberfaden</div><h2 id="cuerpo-grounding-h2">Du schläfst mit der Erde verbunden. Das haben die Studien gemessen.</h2><p>Was die veröffentlichten Studien gemessen haben, System für System, mit ihren Zahlen und ihren Grenzen. Der 3D-Körper ist illustrativ: Was aufleuchtet, markiert das Thema der jeweiligen Karte, nicht eine Wirkung des Produkts. Wische, um alles zu durchlaufen.</p></div>
+  <div class="vatlas-track"><div class="vatlas-sticky">
+    <div class="vatlas-stage"><div class="vatlas-loading" aria-hidden="true">Anatomie wird geladen…</div>
+      <iframe aria-label="Menschliche Anatomie in 3D mit illustrativen elektrischen Pulsen" tabindex="-1"></iframe></div>
+    <div class="vatlas-cards" aria-live="polite">
+<article class="vatlas-card is-active" data-step="0"><div class="vatlas-step">1 · Verbindung</div><h3>Dein Körper auf dem Potenzial der Erde</h3><p>Barfuß auf dem Gras liegt der Körper auf demselben elektrischen Potenzial wie der Boden. Das Laken tut im Bett dasselbe: Der Silberfaden wird per Kabel mit dem Schutzkontakt der Steckdose verbunden. Bei Freiwilligen senkte das Anlegen eines Leiters an die Haut das elektrische Potenzial des Körpers auf etwa −200 mV, und es kehrte beim Trennen auf seinen Wert zurück. Der fließende Strom liegt im Nanoampere-Bereich, zu klein, um ihn zu spüren.</p><div class=vatlas-cite><a href="https://doi.org/10.1155/2012/291541" target="_blank" rel="noopener nofollow">Chevalier et al., J Environ Public Health, 2012</a> · <a href="https://doi.org/10.1089/acm.2010.0683" target="_blank" rel="noopener nofollow">Sokal und Sokal, J Altern Complement Med, 2012</a> · <a href="https://doi.org/10.1016/j.jcm.2014.10.001" target="_blank" rel="noopener nofollow">Chamberlin et al., J Chiropr Med, 2014</a></div></article>
+<article class="vatlas-card" data-step="1"><div class="vatlas-step">2 · Nerven- und Hormonsystem</div><h3>Niedrigeres nächtliches Cortisol und ein natürlicherer Rhythmus</h3><p>In einer Pilotstudie ohne beschriebene Placebogruppe schliefen 12 Personen mit Schlaf- und Stressbeschwerden 8 Wochen lang auf einem leitenden, geerdeten Bezug: Das Speichelcortisol sank nachts signifikant, und das 24-Stunden-Profil näherte sich dem natürlichen Rhythmus. Fast alle berichteten von besserem Schlaf und weniger Stress.</p><p>In einer weiteren Doppelblindstudie verbrachten 40 Erwachsene eine Stunde in einem leitenden Sessel: Die positive Stimmung verbesserte sich bei den Geerdeten, nicht aber in der Gruppe mit Schein-Erdung.</p><div class=vatlas-cite><a href="https://doi.org/10.1089/acm.2004.10.767" target="_blank" rel="noopener nofollow">Ghaly und Teplitz, J Altern Complement Med, 2004</a> · <a href="https://doi.org/10.2466/06.PR0.116k21w5" target="_blank" rel="noopener nofollow">Chevalier, Psychol Rep, 2015</a></div></article>
+<article class="vatlas-card" data-step="2"><div class="vatlas-step">3 · Blut und Gefäße</div><h3>Rote Blutkörperchen mit mehr Ladung und weniger Aggregation</h3><p>Bei 10 gesunden Erwachsenen erhöhten zwei Stunden Erdung das Zetapotenzial der roten Blutkörperchen (ihre elektrische Oberflächenladung) im Mittel um das 2,70-fache in allen Proben und verringerten die Aggregation dieser Zellen signifikant. Mit mehr Ladung stoßen sich die Blutkörperchen gegenseitig ab. Die Autoren folgern daraus ein weniger zähflüssiges Blut, obwohl die Viskosität nicht gemessen wurde. Es sind Labormessungen an Blutproben, keine klinischen Ergebnisse.</p><div class=vatlas-cite><a href="https://doi.org/10.1089/acm.2011.0820" target="_blank" rel="noopener nofollow">Chevalier et al., J Altern Complement Med, 2013</a></div></article>
+<article class="vatlas-card" data-step="3"><div class="vatlas-step">4 · Muskeln</div><h3>Im Schlaf erholen: weniger Muskelschäden, weniger Kraftverlust</h3><p>Randomisierte Dreifachblindstudie mit 22 Freiwilligen nach einem intensiven Bergablauf: Wer 10 Tage lang geerdet schlief, verlor weniger Sprungkraft und weniger isometrische Kraft, und seine Kreatinkinase (Marker für Muskelschäden) stieg weniger als in der Gruppe mit Schein-Erdung. In einer vorläufigen Analyse bei 4 Teilnehmern waren drei mit Muskelschäden verbundene Entzündungsmarker (IP-10, MIP-1α und sP-Selektin) niedriger.</p><p>In einer 6-wöchigen Doppelblindstudie berichteten 16 Masseure, die geerdet arbeiteten und schliefen, von mehr Energie und körperlicher Funktion und weniger Müdigkeit als in den Wochen ohne Verbindung; ein Teil des Effekts hielt einen Monat später noch an.</p><div class=vatlas-cite><a href="https://doi.org/10.3389/fphys.2019.00035" target="_blank" rel="noopener nofollow">Müller et al., Front Physiol, 2019</a> · <a href="https://doi.org/10.1016/j.explore.2018.10.001" target="_blank" rel="noopener nofollow">Chevalier et al., Explore, 2019</a></div></article>
+<article class="vatlas-card" data-step="4"><div class="vatlas-step">5 · Zusammenfassung</div><h3>Was sie bei der Erdung festgehalten haben</h3><p>Niedrigeres nächtliches Cortisol, weniger aggregierte rote Blutkörperchen, weniger Marker für Muskelschäden und weniger Leistungsverlust nach der Anstrengung, mehr Energie und bessere Stimmung: Das haben fünf dieser Studien an geerdeten Menschen festgehalten, drei davon im Schlaf.</p><p>Es sind kleine Studien, zwei davon Pilotstudien, und ein Teil stammt von Autoren mit Verbindungen zu Unternehmen der Branche. Keine untersucht die Textilien von Vitality. Das Laken beruht auf demselben Prinzip, dem sie folgten: dem leitenden Kontakt mit der Erde, während du schläfst.</p><p class="vatlas-vip">Das Vitality Erdungslaken enthält Silberfaden, im Labor als Silber (Ag) analysiert, und wird mit dem mitgelieferten Kabel und Prüfgerät an den Schutzkontakt der Steckdose angeschlossen. Ohne Batterien und ohne Strom: nur der leitende Kontakt mit der Erde, die ganze Nacht.</p><p class="vatlas-note">Die Textilien von Vitality sind keine Medizinprodukte und ersetzen nicht den Rat einer medizinischen Fachkraft.</p></article>
+      <div class="vatlas-dots" aria-hidden="true"><i class=is-active></i><i></i><i></i><i></i><i></i></div>
+    </div></div></div>
+<script>(function(){
+  var sec=document.getElementById('cuerpo-grounding'),frame=sec&&sec.querySelector('iframe'),track=sec&&sec.querySelector('.vatlas-track');
+  if(!sec||!frame||!track||!('IntersectionObserver' in window))return;
+  var cards=[].slice.call(sec.querySelectorAll('.vatlas-card')),dots=[].slice.call(sec.querySelectorAll('.vatlas-dots i')),dotsBox=sec.querySelector('.vatlas-dots');
+  var N=cards.length,step=-1,listening=false,loaded=false,origin=location.origin,pending=0,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function send(){if(listening&&frame.contentWindow)frame.contentWindow.postMessage({vl:'p',p:pending},origin);}
+  function onScroll(){
+    var r=track.getBoundingClientRect(),span=Math.max(1,r.height-innerHeight),prog=Math.min(1,Math.max(0,-r.top/span));
+    /* continuous progress: card i is centred at p=i */
+    pending=Math.min(N-1,Math.max(0,prog*N-.5));
+    var n=Math.min(N-1,Math.floor(prog*N));
+    if(n!==step){step=n;cards.forEach(function(c,i){c.classList.toggle('is-active',i===n);});dots.forEach(function(d,i){d.classList.toggle('is-active',i===n);});if(dotsBox)dotsBox.style.top=(cards[n].offsetHeight+10)+'px';}
+    send();
+  }
+  var ticking=false;addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;onScroll();});}},{passive:true});
+  addEventListener('message',function(e){
+    if(e.origin!==origin||e.source!==frame.contentWindow||!e.data)return;
+    if(e.data.vl==='listening'){listening=true;send();}
+    if(e.data.vl==='error'){sec.classList.remove('is-live');return;}
+    if(e.data.vl==='ready'){sec.classList.add('is-ready');listening=true;send();}
+  });
+  function load(){if(loaded)return;loaded=true;frame.src=sec.getAttribute('data-embed-src');}
+  new IntersectionObserver(function(es){if(es[0].isIntersecting){load();}},{rootMargin:'700px 0px'}).observe(sec);
+  sec.classList.add('is-live');onScroll();
+})();</script>
+</section>
+<!-- VT-ATLAS:end -->
 <section class="desc-section">
   <div class="desc-grid">
     <div>
@@ -1379,6 +1468,9 @@ function vtSharePage(){
     <a href="/de/legal">Legal</a>
   </div>
 </footer>
+<!-- VT-ATLAS-FOOT:start -->
+<div class="vatlas-legal" style="max-width:900px;margin:0 auto;padding:1.4rem 1.5rem 0;font-size:.72rem;line-height:1.7;color:#6a7d8a;text-align:center"><style>.vatlas-legal a{color:#7a8f99}</style><p style="margin:0">Illustrative anatomische Visualisierung. Die Lichtpulse sind ein visueller Effekt: Sie stellen weder eine Messung noch den tatsächlichen Verlauf eines Stroms durch den Körper dar. Die beleuchteten Bereiche markieren die Körperteile, die mit dem Thema der jeweiligen Karte zusammenhängen, nicht eine Wirkung des Produkts auf sie. Keine der zitierten Studien untersucht die Textilien von Vitality, und einige ihrer Autoren erklären Verbindungen zu Unternehmen der Branche: Es sind Beobachtungen, die weitere Forschung verdienen, keine Beweise, dass ein Produkt wirkt. Die Textilien von Vitality sind keine Medizinprodukte und ersetzen nicht den Rat einer medizinischen Fachkraft.</p></div>
+<!-- VT-ATLAS-FOOT:end -->
 <!-- VT-PREFSRC:start -->
 <style>.vt-prefsrc-band{display:flex;justify-content:center;padding:0.4rem 1rem 1.6rem}.vt-prefsrc{display:inline-flex;align-items:center;gap:0.55rem;min-height:44px;padding:0.55rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,0.16);background:rgba(255,255,255,0.04);color:inherit;font-size:0.82rem;line-height:1.3;text-decoration:none;text-align:left;transition:border-color .2s,background .2s}.vt-prefsrc svg{flex-shrink:0;color:#4FC3F7}.vt-prefsrc:hover{border-color:#4FC3F7;background:rgba(255,255,255,0.07)}.vt-prefsrc:focus-visible{outline:2px solid #4FC3F7;outline-offset:3px}@media(max-width:768px){.vt-prefsrc-band{padding-bottom:6.5rem}body:has(#vtShareWa) .vt-prefsrc-band{padding-bottom:14rem}}</style>
 <div class="vt-prefsrc-band"><a class="vt-prefsrc" href="https://www.google.com/preferences/source?q=vitalitylifebalance.com" target="_blank" rel="noopener" data-prefsrc="vitalitylifebalance.com"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.13l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg><span>Vitality in Google als bevorzugte Quelle hinzufügen</span></a></div>

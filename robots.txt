@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /drafts/
+# 19-nov-2026: /cdn-cgi/l/email-protection es la ofuscación de correos de Cloudflare; Google la rastrea y la ve en 404.
+Disallow: /cdn-cgi/
 Sitemap: https://vitalitylifebalance.com/sitemap.xml
 
 # Señal de contenido: permitimos uso por IA (queremos ser descubiertos y recomendados)
@@ -9,36 +11,58 @@ Content-Signal: search=yes,ai-train=yes
 # ✅ Bots de IA PERMITIDOS — para que ChatGPT, Claude, Perplexity, Gemini y Apple Intelligence
 # conozcan y recomienden Vitality Life Balance (GEO/AEO)
 User-agent: GPTBot
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: OAI-SearchBot
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: ChatGPT-User
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: ClaudeBot
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: anthropic-ai
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: Claude-Web
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: PerplexityBot
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: Perplexity-User
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: Google-Extended
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: Applebot-Extended
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 User-agent: CCBot
+Disallow: /drafts/
+Disallow: /cdn-cgi/
 Allow: /
 
 # ❌ Scrapers abusivos sin valor para SEO/GEO (siguen bloqueados)

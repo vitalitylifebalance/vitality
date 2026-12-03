@@ -607,9 +607,11 @@
 .lang-switch a:hover{color:#29B6F6}
 </style>
     <script defer src="/attribution.js?v=1"></script>
+    <script defer src="/cesta.js?v=1"></script>
 <script defer src="/consent.js?v=2"></script>
 <style id="VT-TEXTADJUST">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>
 <style id="VT-MEDIA600-PARITY">@media(max-width:600px){[style*="grid-template-columns:repeat(4,1fr)"]{grid-template-columns:1fr 1fr!important}[style*="grid-template-columns:repeat(3,1fr)"]{grid-template-columns:1fr!important}}@media(max-width:600px){.vtb-row{flex-direction:column;align-items:flex-start}.vtb-btn{width:100%}}</style>
+<style id="VT-GALLERY-MOBILE">@media(max-width:900px){.product-section .gallery{position:static}}</style>
 </head>
 <body>
 
@@ -951,7 +953,7 @@
     <div class="vt-carousel">
       <button class="vt-nav vt-prev" aria-label="Previous">&#8592;</button>
       <button class="vt-nav vt-next" aria-label="Next">&#8594;</button>
-      <div class="vt-grid" data-vt-drift>
+      <div class="vt-grid" data-vt-drift tabindex="0" role="region" aria-label="Testimonials">
       <div class="vt-video">
         <div class="vt-video-badge">Grounding Sheets</div>
         <video src="../testimonio-sabanas-en.mp4#t=0.001" playsinline preload="metadata"></video>
@@ -1051,6 +1053,94 @@ After several uses and washes they still keep their softness, which also adds to
 </script>
 </section>
 <!-- VT-TESTIMONIOS:end -->
+<!-- VT-ATLAS:start -->
+<section class="vatlas" id="cuerpo-grounding" style="--n:5" aria-labelledby="cuerpo-grounding-h2" data-embed-src="/cuerpo-bioelectrico/?embed=1&modo=grounding">
+<style>
+.vatlas{position:relative;background:var(--bg,#070b10);color:var(--text,#e8f4f8)}
+.vatlas-head{max-width:760px;margin:0 auto;padding:6rem 1.5rem 2rem;text-align:center}
+.vatlas-label{font:600 .72rem/1 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#00BCD4);margin-bottom:1rem}
+.vatlas-head h2{font:600 clamp(1.7rem,4vw,2.6rem)/1.15 'Space Grotesk',sans-serif;margin:0 0 1rem}
+.vatlas-head p{color:var(--text2,#9fb4bd);line-height:1.6;margin:0}
+.vatlas-track{position:relative}
+.vatlas.is-live .vatlas-track{height:calc(var(--n) * 85vh);height:calc(var(--n) * 85svh)}
+.vatlas-sticky{position:sticky;top:80px;height:calc(100vh - 80px);height:calc(100svh - 80px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:1rem;padding:0 clamp(1rem,4vw,4rem);overflow:hidden}
+.vatlas-stage{position:relative;height:min(80svh,780px);border-radius:18px;overflow:hidden;background:#070b10;border:1px solid rgba(72,202,228,.14)}
+.vatlas-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .6s cubic-bezier(.23,1,.32,1)}
+.vatlas.is-ready .vatlas-stage iframe{opacity:1}
+.vatlas-loading{position:absolute;inset:0;display:grid;place-items:center;font:500 .8rem 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(72,202,228,.7);transition:opacity .4s}
+.vatlas.is-ready .vatlas-loading{opacity:0;pointer-events:none}
+.vatlas-cards{position:relative;min-height:34rem}
+.vatlas-card{position:absolute;inset:0 0 auto 0;padding:1.6rem 1.6rem 1.4rem;border-radius:16px;background:rgba(10,16,22,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(72,202,228,.2);opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .45s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1)}
+.vatlas-card.is-active{opacity:1;transform:none;pointer-events:auto}
+.vatlas-card .vatlas-step{font:600 .7rem 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#00BCD4)}
+.vatlas-card h3{font:600 1.35rem/1.2 'Space Grotesk',sans-serif;margin:.5rem 0 .8rem}
+.vatlas-card p{margin:0 0 .7rem;line-height:1.55;font-size:.95rem;color:var(--text,#e8f4f8)}
+.vatlas-card .vatlas-cite{font-size:.76rem;line-height:1.5;color:var(--text2,#9fb4bd)}.vatlas-card .vatlas-cite a{text-decoration:none;border-bottom:1px solid rgba(79,195,247,.35)}.vatlas-card .vatlas-note{font-size:.84rem;line-height:1.5;color:var(--text2,#9fb4bd);border-top:1px solid rgba(255,255,255,.08);padding-top:.65rem;margin:.75rem 0 0}.vatlas-card .vatlas-vip{border-top:1px solid rgba(255,255,255,.08);padding-top:.7rem;margin:.75rem 0 0;font-size:.88rem;color:var(--text,#e8f4f8)}
+
+.vatlas-card a{color:var(--cyan2,#4FC3F7)}
+.vatlas-dots{position:absolute;left:0;right:0;top:calc(34rem + .6rem);display:flex;gap:.5rem}
+.vatlas-dots i{width:26px;height:3px;border-radius:2px;background:rgba(255,255,255,.14);transition:background .3s,width .45s cubic-bezier(.23,1,.32,1)}
+.vatlas-dots i.is-active{background:var(--cyan,#00BCD4);width:46px}
+.vatlas-foot{max-width:760px;margin:0 auto;padding:1.5rem 1.5rem 5rem;text-align:center;font-size:.8rem;line-height:1.6;color:var(--text2,#9fb4bd)}
+.vatlas-foot a{color:var(--cyan2,#4FC3F7)}
+/* sin JS / sin scroll-jacking: tarjetas apiladas, sin iframe */
+.vatlas:not(.is-live) .vatlas-sticky{display:block;height:auto;padding:0 1.5rem}
+.vatlas:not(.is-live) .vatlas-stage{display:none}
+.vatlas:not(.is-live) .vatlas-cards{min-height:0;display:grid;gap:1rem;max-width:760px;margin:0 auto}
+.vatlas:not(.is-live) .vatlas-card{position:static;opacity:1;transform:none;pointer-events:auto}
+.vatlas:not(.is-live) .vatlas-dots{display:none}
+@media (max-width:860px){
+ /* cabecera fija (~80px) + barra de compra fija (~70px) de la ficha: la tarjeta larga hace scroll dentro en vez de cortarse */
+ .vatlas-sticky{top:80px;height:calc(100vh - 150px);height:calc(100svh - 150px);grid-template-columns:1fr;grid-template-rows:minmax(0,22svh) minmax(0,1fr);align-content:start;padding:.6rem 1rem 0;gap:.6rem}
+ .vatlas-stage{height:22svh}
+ .vatlas-cards{min-height:0;height:100%}
+ .vatlas-card{max-height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:.9rem 1rem .8rem}
+ .vatlas-dots{display:none}
+ .vatlas-card h3{font-size:1.05rem;margin:.3rem 0 .45rem}
+ .vatlas-card p{font-size:.78rem;line-height:1.4;margin-bottom:.4rem}.vatlas-card .vatlas-note,.vatlas-card .vatlas-vip{font-size:.74rem;margin-top:.45rem;padding-top:.4rem}
+ .vatlas-card .vatlas-vip{margin-top:.55rem;padding-top:.55rem;font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){.vatlas-card,.vatlas-dots i,.vatlas-stage iframe{transition:none}}
+</style>
+  <div class="vatlas-head"><div class="vatlas-label">Grounding · sheet with silver thread</div><h2 id="cuerpo-grounding-h2">You sleep connected to the Earth. Here is what the studies measured.</h2><p>What the published studies measured, system by system, with their figures and their limits. The 3D body is illustrative: what lights up marks the topic of each card, not an effect of the product. Swipe to go through it.</p></div>
+  <div class="vatlas-track"><div class="vatlas-sticky">
+    <div class="vatlas-stage"><div class="vatlas-loading" aria-hidden="true">Loading anatomy…</div>
+      <iframe aria-label="3D human anatomy with illustrative electrical pulses" tabindex="-1"></iframe></div>
+    <div class="vatlas-cards" aria-live="polite">
+<article class="vatlas-card is-active" data-step="0"><div class="vatlas-step">1 · Connection</div><h3>Your body, at the Earth&#x27;s potential</h3><p>Barefoot on grass, the body is at the same electrical potential as the ground. The sheet does the same in bed: the silver thread connects by cable to the ground port of the wall outlet. In volunteers, connecting a conductor to the skin lowered the body&#x27;s electrical potential to about −200 mV and it returned to its value on disconnecting. The current that flows is in the nanoamps, too small to feel.</p><div class=vatlas-cite><a href="https://doi.org/10.1155/2012/291541" target="_blank" rel="noopener nofollow">Chevalier et al., J Environ Public Health, 2012</a> · <a href="https://doi.org/10.1089/acm.2010.0683" target="_blank" rel="noopener nofollow">Sokal and Sokal, J Altern Complement Med, 2012</a> · <a href="https://doi.org/10.1016/j.jcm.2014.10.001" target="_blank" rel="noopener nofollow">Chamberlin et al., J Chiropr Med, 2014</a></div></article>
+<article class="vatlas-card" data-step="1"><div class="vatlas-step">2 · Nervous and hormonal system</div><h3>Lower night-time cortisol and a more natural rhythm</h3><p>In a pilot with no placebo group described, 12 people with sleep and stress complaints slept for 8 weeks on a conductive cover connected to ground: salivary cortisol dropped significantly during the night and the 24-hour profile moved closer to the natural rhythm. Almost all reported sleeping better and less stress.</p><p>In another double-blind study, 40 adults spent an hour in a conductive armchair: positive mood improved in those who were grounded and not in the sham connection group.</p><div class=vatlas-cite><a href="https://doi.org/10.1089/acm.2004.10.767" target="_blank" rel="noopener nofollow">Ghaly and Teplitz, J Altern Complement Med, 2004</a> · <a href="https://doi.org/10.2466/06.PR0.116k21w5" target="_blank" rel="noopener nofollow">Chevalier, Psychol Rep, 2015</a></div></article>
+<article class="vatlas-card" data-step="2"><div class="vatlas-step">3 · Blood and vessels</div><h3>Red blood cells with more charge and less aggregation</h3><p>In 10 healthy adults, two hours connected to ground increased the zeta potential of red blood cells (their surface electrical charge) by an average of 2.70 times in all samples, and significantly reduced the aggregation of these cells. With more charge, the cells repel each other. The authors infer from this a less viscous blood, although viscosity was not measured. These are laboratory measurements on blood samples, not clinical results.</p><div class=vatlas-cite><a href="https://doi.org/10.1089/acm.2011.0820" target="_blank" rel="noopener nofollow">Chevalier et al., J Altern Complement Med, 2013</a></div></article>
+<article class="vatlas-card" data-step="3"><div class="vatlas-step">4 · Muscles</div><h3>Recovering while you sleep: less muscle damage, less loss of strength</h3><p>Randomized, triple-blind trial with 22 volunteers after an intense downhill run: those who slept grounded for 10 days lost less jumping performance and less isometric strength, and their creatine kinase (a marker of muscle damage) rose less than in the sham connection group. In a preliminary analysis of 4 participants, three inflammation markers associated with muscle damage (IP-10, MIP-1α and sP-selectin) were lower.</p><p>In a 6-week double-blind trial, 16 massage therapists who worked and slept grounded reported more energy and physical function and less fatigue than in the weeks without connection; part of the effect was still there a month later.</p><div class=vatlas-cite><a href="https://doi.org/10.3389/fphys.2019.00035" target="_blank" rel="noopener nofollow">Müller et al., Front Physiol, 2019</a> · <a href="https://doi.org/10.1016/j.explore.2018.10.001" target="_blank" rel="noopener nofollow">Chevalier et al., Explore, 2019</a></div></article>
+<article class="vatlas-card" data-step="4"><div class="vatlas-step">5 · Summary</div><h3>What they recorded when grounded</h3><p>Lower night-time cortisol, less aggregated red blood cells, less muscle damage marker and less loss of performance after exertion, more energy and better mood: that is what five of these studies recorded in grounded people, three of them while sleeping.</p><p>They are small studies, two of them pilots, and some of them by authors with ties to companies in the sector. None of them evaluates Vitality textiles. The sheet is based on the same principle they followed: conductive contact with the ground while you sleep.</p><p class="vatlas-vip">The Vitality Grounding sheet contains silver thread, analyzed in a laboratory as silver (Ag), and connects to the ground port of the wall outlet with the cable and the verification tester included. No batteries or electricity: only the conductive contact with the Earth, all night.</p><p class="vatlas-note">Vitality textiles are not medical devices and do not replace the advice of a healthcare professional.</p></article>
+      <div class="vatlas-dots" aria-hidden="true"><i class=is-active></i><i></i><i></i><i></i><i></i></div>
+    </div></div></div>
+<script>(function(){
+  var sec=document.getElementById('cuerpo-grounding'),frame=sec&&sec.querySelector('iframe'),track=sec&&sec.querySelector('.vatlas-track');
+  if(!sec||!frame||!track||!('IntersectionObserver' in window))return;
+  var cards=[].slice.call(sec.querySelectorAll('.vatlas-card')),dots=[].slice.call(sec.querySelectorAll('.vatlas-dots i')),dotsBox=sec.querySelector('.vatlas-dots');
+  var N=cards.length,step=-1,listening=false,loaded=false,origin=location.origin,pending=0,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function send(){if(listening&&frame.contentWindow)frame.contentWindow.postMessage({vl:'p',p:pending},origin);}
+  function onScroll(){
+    var r=track.getBoundingClientRect(),span=Math.max(1,r.height-innerHeight),prog=Math.min(1,Math.max(0,-r.top/span));
+    /* continuous progress: card i is centred at p=i */
+    pending=Math.min(N-1,Math.max(0,prog*N-.5));
+    var n=Math.min(N-1,Math.floor(prog*N));
+    if(n!==step){step=n;cards.forEach(function(c,i){c.classList.toggle('is-active',i===n);});dots.forEach(function(d,i){d.classList.toggle('is-active',i===n);});if(dotsBox)dotsBox.style.top=(cards[n].offsetHeight+10)+'px';}
+    send();
+  }
+  var ticking=false;addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;onScroll();});}},{passive:true});
+  addEventListener('message',function(e){
+    if(e.origin!==origin||e.source!==frame.contentWindow||!e.data)return;
+    if(e.data.vl==='listening'){listening=true;send();}
+    if(e.data.vl==='error'){sec.classList.remove('is-live');return;}
+    if(e.data.vl==='ready'){sec.classList.add('is-ready');listening=true;send();}
+  });
+  function load(){if(loaded)return;loaded=true;frame.src=sec.getAttribute('data-embed-src');}
+  new IntersectionObserver(function(es){if(es[0].isIntersecting){load();}},{rootMargin:'700px 0px'}).observe(sec);
+  sec.classList.add('is-live');onScroll();
+})();</script>
+</section>
+<!-- VT-ATLAS:end -->
 <section class="desc-section">
   <div class="desc-grid">
     <div>
@@ -1341,6 +1431,9 @@ function vtSharePage(){
     <a href="/en/legal">Legal</a>
   </div>
 </footer>
+<!-- VT-ATLAS-FOOT:start -->
+<div class="vatlas-legal" style="max-width:900px;margin:0 auto;padding:1.4rem 1.5rem 0;font-size:.72rem;line-height:1.7;color:#6a7d8a;text-align:center"><style>.vatlas-legal a{color:#7a8f99}</style><p style="margin:0">Illustrative anatomical visualization. The light pulses are a visual effect: they do not represent a measurement or the actual path of any current through the body. The highlighted areas mark the body parts related to what each card studies, not an effect of the product on them. None of the studies cited evaluates Vitality textiles, and some of their authors declare ties to companies in the sector: they are observations that deserve more research, not proof that a product works. Vitality textiles are not medical devices and do not replace the advice of a healthcare professional.</p></div>
+<!-- VT-ATLAS-FOOT:end -->
 <!-- VT-PREFSRC:start -->
 <style>.vt-prefsrc-band{display:flex;justify-content:center;padding:0.4rem 1rem 1.6rem}.vt-prefsrc{display:inline-flex;align-items:center;gap:0.55rem;min-height:44px;padding:0.55rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,0.16);background:rgba(255,255,255,0.04);color:inherit;font-size:0.82rem;line-height:1.3;text-decoration:none;text-align:left;transition:border-color .2s,background .2s}.vt-prefsrc svg{flex-shrink:0;color:#4FC3F7}.vt-prefsrc:hover{border-color:#4FC3F7;background:rgba(255,255,255,0.07)}.vt-prefsrc:focus-visible{outline:2px solid #4FC3F7;outline-offset:3px}@media(max-width:768px){.vt-prefsrc-band{padding-bottom:6.5rem}body:has(#vtShareWa) .vt-prefsrc-band{padding-bottom:14rem}}</style>
 <div class="vt-prefsrc-band"><a class="vt-prefsrc" href="https://www.google.com/preferences/source?q=vitalitylifebalance.com" target="_blank" rel="noopener" data-prefsrc="vitalitylifebalance.com"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.13l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg><span>Add Vitality as a preferred source on Google</span></a></div>

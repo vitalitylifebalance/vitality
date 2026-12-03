@@ -496,6 +496,7 @@ footer{background:var(--bg2);padding:60px 5%;border-top:1px solid rgba(0,119,182
 .lang-switch a:hover{color:#29B6F6}
 </style>
     <script defer src="/attribution.js?v=1"></script>
+    <script defer src="/cesta.js?v=1"></script>
 <script defer src="/consent.js?v=2"></script>
 <style id="VT-TEXTADJUST">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>
 </head>
@@ -563,8 +564,8 @@ footer{background:var(--bg2);padding:60px 5%;border-top:1px solid rgba(0,119,182
 
 <!-- STATS -->
 <div class="stats-bar">
-  <div class="stat-item"><div class="stat-value">50+</div><div class="stat-label" data-i18n="stat_clinical">Estudios Clínicos</div></div>
-  <div class="stat-item"><div class="stat-value">13</div><div class="stat-label" data-i18n="stat_profiles">Perfiles de Beneficiarios</div></div>
+  <a href="/estudios-grounding" style="display:contents;color:inherit;text-decoration:none"><div class="stat-item"><div class="stat-value">26</div><div class="stat-label" data-i18n="stat_clinical">Estudios revisados</div></div></a>
+  <div class="stat-item"><div class="stat-value">13</div><div class="stat-label" data-i18n="stat_profiles">Perfiles de uso</div></div>
   <div class="stat-item"><div class="stat-value">8</div><div class="stat-label" data-i18n="stat_systems">Sistemas del Cuerpo</div></div>
   <div class="stat-item"><div class="stat-value">7</div><div class="stat-label" data-i18n="stat_techniques">Técnicas de Biohacking</div></div>
 </div>
@@ -575,12 +576,12 @@ footer{background:var(--bg2);padding:60px 5%;border-top:1px solid rgba(0,119,182
     <div class="sparkle-box">
       <div class="section-tag" data-i18n="section_tag_fundamentals">Fundamentos</div>
       <h2 class="section-title" data-i18n="section_title_quees">¿Qué es el <span>Grounding</span>?</h2>
-      <p class="section-desc" data-i18n="section_desc_quees">El grounding (o earthing) es una técnica simple: caminar descalzo sobre tierra, hierba o arena. La Tierra es una fuente inagotable de electrones libres. Las investigaciones publicadas sugieren que, al entrar en contacto con el cuerpo, pueden actuar como antioxidantes naturales y neutralizar radicales libres.</p>
+      <p class="section-desc" data-i18n="section_desc_quees">El grounding (o earthing) es una práctica sencilla: caminar descalzo sobre tierra, hierba o arena. Algunos investigadores proponen que los electrones de la Tierra podrían actuar como antioxidantes; es una hipótesis todavía en estudio.</p>
       <div class="mechanism-grid">
-        <div class="mechanism-card reveal"><div class="mech-icon"><i data-lucide="zap" class="lc"></i></div><h3 class="mech-title" data-i18n="mech_electrons">Transferencia de Electrones</h3><p class="mech-desc">Los electrones libres de la Tierra fluyen hacia el cuerpo, neutralizando radicales libres prooxidantes que causan inflamación crónica.</p></div>
-        <div class="mechanism-card reveal reveal-d1"><div class="mech-icon"><i data-lucide="waves" class="lc"></i></div><h3 class="mech-title" data-i18n="mech_circadian">Ritmo Circadiano</h3><p class="mech-desc">El campo geomagnético regula el ciclo cortisol-melatonina, restaurando el reloj biológico natural y mejorando la calidad del sueño.</p></div>
-        <div class="mechanism-card reveal reveal-d2"><div class="mech-icon"><i data-lucide="brain" class="lc"></i></div><h3 class="mech-title" data-i18n="mech_nervous">Sistema Nervioso</h3><p class="mech-desc">Diversos estudios documentan una activación del sistema nervioso parasimpático —el modo "descanso y recuperación" del cuerpo— durante el contacto con la Tierra.</p></div>
-        <div class="mechanism-card reveal reveal-d3"><div class="mech-icon"><i data-lucide="shield" class="lc"></i></div><h3 class="mech-title" data-i18n="mech_inflammation">Inflamación Sistémica</h3><p class="mech-desc">En las poblaciones estudiadas, los investigadores han medido descensos en marcadores proinflamatorios como IL-6, TNF-α y CRP. Datos prometedores que la ciencia sigue ampliando.</p></div>
+        <div class="mechanism-card reveal"><div class="mech-icon"><i data-lucide="zap" class="lc"></i></div><h3 class="mech-title" data-i18n="mech_electrons">Transferencia de Electrones</h3><p class="mech-desc">Algunos investigadores proponen que los electrones de la Tierra podrían actuar como antioxidantes; es una hipótesis todavía en estudio.</p></div>
+        <div class="mechanism-card reveal reveal-d1"><div class="mech-icon"><i data-lucide="waves" class="lc"></i></div><h3 class="mech-title" data-i18n="mech_circadian">Ritmo Circadiano</h3><p class="mech-desc">Un estudio piloto pequeño (Ghaly y Teplitz, 2004) observó cambios en el ritmo nocturno del cortisol durante el grounding. Es evidencia preliminar.</p></div>
+        <div class="mechanism-card reveal reveal-d2"><div class="mech-icon"><i data-lucide="brain" class="lc"></i></div><h3 class="mech-title" data-i18n="mech_nervous">Sistema Nervioso</h3><p class="mech-desc">Algunos estudios pequeños han observado cambios en la variabilidad de la frecuencia cardiaca, un indicador de la actividad del sistema nervioso autónomo, durante el contacto con la Tierra. Es evidencia preliminar.</p></div>
+        <div class="mechanism-card reveal reveal-d3"><div class="mech-icon"><i data-lucide="shield" class="lc"></i></div><h3 class="mech-title" data-i18n="mech_inflammation">Inflamación Sistémica</h3><p class="mech-desc">Algunos estudios pequeños han medido marcadores de inflamación durante el grounding. Los resultados son preliminares y no permiten sacar conclusiones.</p></div>
       </div>
     </div>
   </div>
@@ -590,9 +591,9 @@ footer{background:var(--bg2);padding:60px 5%;border-top:1px solid rgba(0,119,182
 <section id="sistemas">
   <div class="section-inner">
     <div class="sparkle-box">
-      <div class="section-tag" data-i18n="section_tag_benefits">Beneficios Específicos</div>
+      <div class="section-tag" data-i18n="section_tag_benefits">Qué se ha estudiado</div>
       <h2 class="section-title" data-i18n="section_title_systems">Sistemas del <span>Cuerpo</span></h2>
-      <p class="section-desc" data-i18n="section_desc_systems">El grounding impacta de manera diferenciada cada uno de los 8 sistemas fisiológicos principales. Desliza horizontalmente para explorar cómo beneficia a cada uno.</p>
+      <p class="section-desc" data-i18n="section_desc_systems">Qué ha explorado la investigación preliminar en cada uno de los 8 sistemas fisiológicos principales. Desliza horizontalmente para verlo.</p>
       <div class="sistemas-container">
         <div class="particles-bg"></div>
         <button class="scroller-arrow scroller-arrow-prev" id="sistemasPrev" aria-label="Anterior">&#8592;</button>
@@ -608,8 +609,8 @@ footer{background:var(--bg2);padding:60px 5%;border-top:1px solid rgba(0,119,182
   <div class="section-inner">
     <div class="sparkle-box">
       <div class="section-tag" data-i18n="section_tag_research">Investigación Peer-Reviewed</div>
-      <h2 class="section-title" data-i18n="section_title_science">La <span>Ciencia</span> Respalda</h2>
-      <p class="section-desc" data-i18n="section_desc_science">Más de 20 estudios clínicos y de laboratorio demuestran el impacto del grounding en marcadores fisiológicos clave.</p>
+      <h2 class="section-title" data-i18n="section_title_science">Qué dice la <span>investigación</span></h2>
+      <p class="section-desc" data-i18n="section_desc_science">Estudios reales, con su enlace, su tamaño de muestra y sus límites. La evidencia es preliminar.</p>
       <div class="tab-buttons">
         <button class="tab-btn active" onclick="filterResearch('all')">Todos</button>
         <button class="tab-btn" onclick="filterResearch('cardio')">Cardiovascular</button>
@@ -695,7 +696,7 @@ footer{background:var(--bg2);padding:60px 5%;border-top:1px solid rgba(0,119,182
         <a href="/funcionan-sabanas-grounding" style="text-decoration:none;background:rgba(255,255,255,0.03);border:1px solid rgba(0,188,212,0.18);border-radius:16px;padding:1.7rem;display:block">
           <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:#48CAE4;margin-bottom:0.7rem">Experiencia de Uso</div>
           <h3 style="color:#E0EAF0;font-size:1.15rem;margin-bottom:0.6rem;line-height:1.3">¿Funcionan las Sábanas de Grounding? La Verdad Honesta</h3>
-          <p style="color:#8A9BAA;font-size:0.9rem;line-height:1.6">Por qué a algunos les funciona y a otros no: las 3 causas reales, plazos honestos y qué esperar de verdad →</p>
+          <p style="color:#8A9BAA;font-size:0.9rem;line-height:1.6">Qué dicen los estudios, por qué hay quien no nota nada con su sábana de grounding y qué esperar de verdad →</p>
         </a>
         <a href="/grounding-opiniones-negativas" style="text-decoration:none;background:rgba(255,255,255,0.03);border:1px solid rgba(0,188,212,0.18);border-radius:16px;padding:1.7rem;display:block">
           <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:#48CAE4;margin-bottom:0.7rem">Opiniones</div>
@@ -829,10 +830,15 @@ footer{background:var(--bg2);padding:60px 5%;border-top:1px solid rgba(0,119,182
           <h3 style="color:#E0EAF0;font-size:1.15rem;margin-bottom:0.6rem;line-height:1.3">Conexión a Tierra y Dolor Articular</h3>
           <p style="color:#8A9BAA;font-size:0.9rem;line-height:1.6">Qué dice la evidencia sobre inflamación y percepción de molestia, sin promesas de cura →</p>
         </a>
-        <a href="/remedios-naturales-para-el-insomnio-y-earthing" style="text-decoration:none;background:rgba(255,255,255,0.03);border:1px solid rgba(0,188,212,0.18);border-radius:16px;padding:1.7rem;display:block">
+        <a href="/earthing-y-descanso-nocturno" style="text-decoration:none;background:rgba(255,255,255,0.03);border:1px solid rgba(0,188,212,0.18);border-radius:16px;padding:1.7rem;display:block">
           <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:#48CAE4;margin-bottom:0.7rem">Bienestar</div>
-          <h3 style="color:#E0EAF0;font-size:1.15rem;margin-bottom:0.6rem;line-height:1.3">Remedios Naturales para el Insomnio y Earthing</h3>
+          <h3 style="color:#E0EAF0;font-size:1.15rem;margin-bottom:0.6rem;line-height:1.3">Earthing y descanso nocturno: qué observaron los autores de los estudios</h3>
           <p style="color:#8A9BAA;font-size:0.9rem;line-height:1.6">Valeriana, magnesio, melatonina y earthing nocturno: dónde encaja cada uno →</p>
+        </a>
+        <a href="/grounding-y-sueno-que-dicen-los-estudios" style="text-decoration:none;background:rgba(255,255,255,0.03);border:1px solid rgba(0,188,212,0.18);border-radius:16px;padding:1.7rem;display:block">
+          <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:#48CAE4;margin-bottom:0.7rem">Bienestar</div>
+          <h3 style="color:#E0EAF0;font-size:1.15rem;margin-bottom:0.6rem;line-height:1.3">Grounding y Sueño: Qué Dicen los Estudios</h3>
+          <p style="color:#8A9BAA;font-size:0.9rem;line-height:1.6">Los dos estudios en personas que midieron el sueño, lo que midieron y lo que no →</p>
         </a>
       </div>
 
@@ -944,7 +950,7 @@ const translations = {
     hero_subtitle: 'Descubre la investigación científica detrás de la conexión con la tierra',
     hero_desc: 'Más de 20 estudios publicados, casi todos pequeños y preliminares, han explorado la relación del grounding con el ritmo circadiano, marcadores de inflamación y el sistema nervioso autónomo.',
     hero_btn: 'Explorar la Ciencia →',
-    stat_clinical: 'Estudios publicados',
+    stat_clinical: 'Estudios revisados',
     stat_profiles: 'Perfiles de uso',
     stat_systems: 'Sistemas del Cuerpo',
     stat_techniques: 'Técnicas de Biohacking',
@@ -955,7 +961,7 @@ const translations = {
     mech_circadian: 'Ritmo Circadiano',
     mech_nervous: 'Sistema Nervioso',
     mech_inflammation: 'Inflamación Sistémica',
-    section_tag_benefits: 'Beneficios Específicos',
+    section_tag_benefits: 'Qué se ha estudiado',
     section_title_systems: 'Sistemas del Cuerpo',
     section_desc_systems: 'Qué ha explorado la investigación preliminar en cada uno de los 8 sistemas fisiológicos principales. Desliza horizontalmente para verlo.',
     section_tag_research: 'Investigación Peer-Reviewed',
@@ -992,7 +998,7 @@ const translations = {
     hero_subtitle: 'Discover the science behind connection with the Earth',
     hero_desc: 'More than 20 published studies, mostly small and preliminary, have explored grounding in relation to circadian rhythm, inflammation markers and the autonomic nervous system.',
     hero_btn: 'Explore the Science →',
-    stat_clinical: 'Published studies',
+    stat_clinical: 'Studies reviewed',
     stat_profiles: 'Usage profiles',
     stat_systems: 'Body Systems',
     stat_techniques: 'Biohacking Techniques',
@@ -1003,7 +1009,7 @@ const translations = {
     mech_circadian: 'Circadian Rhythm',
     mech_nervous: 'Nervous System',
     mech_inflammation: 'Systemic Inflammation',
-    section_tag_benefits: 'Specific Benefits',
+    section_tag_benefits: 'What has been studied',
     section_title_systems: 'Body Systems',
     section_desc_systems: 'What preliminary research has explored in each of the 8 main physiological systems. Scroll horizontally to see it.',
     section_tag_research: 'Peer-Reviewed Research',
@@ -1040,7 +1046,7 @@ const translations = {
     hero_subtitle: 'Découvrez la science derrière la connexion avec la Terre',
     hero_desc: 'Plus de 20 études publiées, pour la plupart petites et préliminaires, ont exploré le lien entre la mise à la terre, le rythme circadien, les marqueurs d’inflammation et le système nerveux autonome.',
     hero_btn: 'Explorer la Science →',
-    stat_clinical: 'Études publiées',
+    stat_clinical: 'Études examinées',
     stat_profiles: 'Profils d’usage',
     stat_systems: 'Systèmes du Corps',
     stat_techniques: 'Techniques de Biohacking',
@@ -1051,7 +1057,7 @@ const translations = {
     mech_circadian: 'Rythme Circadien',
     mech_nervous: 'Système Nerveux',
     mech_inflammation: 'Inflammation Systémique',
-    section_tag_benefits: 'Avantages Spécifiques',
+    section_tag_benefits: 'Ce qui a été étudié',
     section_title_systems: 'Systèmes du Corps',
     section_desc_systems: 'Ce que la recherche préliminaire a exploré dans chacun des 8 grands systèmes physiologiques. Faites défiler horizontalement pour le voir.',
     section_tag_research: 'Recherche Évaluée par les Pairs',
@@ -1088,7 +1094,7 @@ const translations = {
     hero_subtitle: 'Entdecken Sie die Wissenschaft hinter der Verbindung mit der Erde',
     hero_desc: 'Mehr als 20 veröffentlichte, meist kleine und vorläufige Studien haben Grounding im Zusammenhang mit dem zirkadianen Rhythmus, Entzündungsmarkern und dem autonomen Nervensystem untersucht.',
     hero_btn: 'Erkunden Sie die Wissenschaft →',
-    stat_clinical: 'Veröffentlichte Studien',
+    stat_clinical: 'Ausgewertete Studien',
     stat_profiles: 'Nutzungsprofile',
     stat_systems: 'Körpersysteme',
     stat_techniques: 'Biohacking-Techniken',
@@ -1099,7 +1105,7 @@ const translations = {
     mech_circadian: 'Zirkadianer Rhythmus',
     mech_nervous: 'Nervensystem',
     mech_inflammation: 'Systemische Entzündung',
-    section_tag_benefits: 'Spezifische Vorteile',
+    section_tag_benefits: 'Was untersucht wurde',
     section_title_systems: 'Körpersysteme',
     section_desc_systems: 'Was vorläufige Forschung in jedem der 8 wichtigsten physiologischen Systeme untersucht hat. Horizontal scrollen, um es zu sehen.',
     section_tag_research: 'Peer-Review-Forschung',
@@ -1136,7 +1142,7 @@ const translations = {
     hero_subtitle: 'Descubra a ciência por trás da conexão com a Terra',
     hero_desc: 'Mais de 20 estudos publicados, na maioria pequenos e preliminares, exploraram a relação do aterramento com o ritmo circadiano, marcadores de inflamação e o sistema nervoso autônomo.',
     hero_btn: 'Explorar a Ciência →',
-    stat_clinical: 'Estudos publicados',
+    stat_clinical: 'Estudos revistos',
     stat_profiles: 'Perfis de uso',
     stat_systems: 'Sistemas do Corpo',
     stat_techniques: 'Técnicas de Biohacking',
@@ -1147,7 +1153,7 @@ const translations = {
     mech_circadian: 'Ritmo Circadiano',
     mech_nervous: 'Sistema Nervoso',
     mech_inflammation: 'Inflamação Sistêmica',
-    section_tag_benefits: 'Benefícios Específicos',
+    section_tag_benefits: 'O que foi estudado',
     section_title_systems: 'Sistemas do Corpo',
     section_desc_systems: 'O que a pesquisa preliminar explorou em cada um dos 8 principais sistemas fisiológicos. Deslize na horizontal para ver.',
     section_tag_research: 'Pesquisa Revisada por Pares',
@@ -1184,7 +1190,7 @@ const translations = {
     hero_subtitle: 'Scopri la scienza dietro la connessione con la Terra',
     hero_desc: 'Più di 20 studi pubblicati, per lo più piccoli e preliminari, hanno esplorato il rapporto tra grounding, ritmo circadiano, marcatori di infiammazione e sistema nervoso autonomo.',
     hero_btn: 'Esplora la Scienza →',
-    stat_clinical: 'Studi pubblicati',
+    stat_clinical: 'Studi esaminati',
     stat_profiles: 'Profili d’uso',
     stat_systems: 'Sistemi del Corpo',
     stat_techniques: 'Tecniche di Biohacking',
@@ -1195,7 +1201,7 @@ const translations = {
     mech_circadian: 'Ritmo Circadiano',
     mech_nervous: 'Sistema Nervoso',
     mech_inflammation: 'Infiammazione Sistemica',
-    section_tag_benefits: 'Vantaggi Specifici',
+    section_tag_benefits: 'Cosa è stato studiato',
     section_title_systems: 'Sistemi del Corpo',
     section_desc_systems: 'Cosa ha esplorato la ricerca preliminare in ciascuno degli 8 principali sistemi fisiologici. Scorri orizzontalmente per vederlo.',
     section_tag_research: 'Ricerca Peer-Reviewed',
@@ -1232,7 +1238,7 @@ const translations = {
     hero_subtitle: '发现与地球连接背后的科学',
     hero_desc: '已有20多项已发表的研究（大多规模小且属初步研究）探讨了接地与昼夜节律、炎症标志物和自主神经系统的关系。',
     hero_btn: '探索科学 →',
-    stat_clinical: '已发表研究',
+    stat_clinical: '已审阅研究',
     stat_profiles: '使用人群',
     stat_systems: '身体系统',
     stat_techniques: '生物黑客技术',
@@ -1243,7 +1249,7 @@ const translations = {
     mech_circadian: '昼夜节律',
     mech_nervous: '神经系统',
     mech_inflammation: '全身炎症',
-    section_tag_benefits: '具体好处',
+    section_tag_benefits: '已研究的内容',
     section_title_systems: '身体系统',
     section_desc_systems: '初步研究在8个主要生理系统中分别探讨了什么。横向滑动查看。',
     section_tag_research: '同行评审研究',
@@ -1280,7 +1286,7 @@ const translations = {
     hero_subtitle: '地球との繋がりの科学を発見する',
     hero_desc: '20件以上の発表済み研究（多くは小規模で予備的なもの）が、アーシングと概日リズム、炎症マーカー、自律神経系との関係を調べています。',
     hero_btn: '科学を探索 →',
-    stat_clinical: '発表済みの研究',
+    stat_clinical: '掲載している研究',
     stat_profiles: '利用者プロフィール',
     stat_systems: '身体システム',
     stat_techniques: 'バイオハッキング技術',
@@ -1291,7 +1297,7 @@ const translations = {
     mech_circadian: '概日リズム',
     mech_nervous: '神経系',
     mech_inflammation: '全身性炎症',
-    section_tag_benefits: '特定の利点',
+    section_tag_benefits: '研究されてきたこと',
     section_title_systems: '身体システム',
     section_desc_systems: '8つの主要な生理系ごとに、予備的な研究が何を調べてきたか。横にスクロールしてご覧ください。',
     section_tag_research: 'ピアレビュー研究',
@@ -1328,7 +1334,7 @@ const translations = {
     hero_subtitle: '지구와의 연결 뒤에 있는 과학을 발견하세요',
     hero_desc: '20건 이상의 발표된 연구(대부분 소규모의 예비 연구)가 어싱과 일주기 리듬, 염증 지표, 자율신경계의 관계를 살펴봤습니다.',
     hero_btn: '과학 탐색 →',
-    stat_clinical: '발표된 연구',
+    stat_clinical: '검토한 연구',
     stat_profiles: '이용자 프로필',
     stat_systems: '신체 시스템',
     stat_techniques: '바이오해킹 기법',
@@ -1339,7 +1345,7 @@ const translations = {
     mech_circadian: '생체 리듬',
     mech_nervous: '신경계',
     mech_inflammation: '전신 염증',
-    section_tag_benefits: '구체적 이점',
+    section_tag_benefits: '연구된 내용',
     section_title_systems: '신체 시스템',
     section_desc_systems: '예비 연구가 8가지 주요 생리 시스템 각각에서 무엇을 살펴봤는지 확인하세요. 가로로 스크롤하세요.',
     section_tag_research: '동료 검토 연구',
@@ -1376,7 +1382,7 @@ const translations = {
     hero_subtitle: 'اكتشف العلم وراء الاتصال بالأرض',
     hero_desc: 'بحثت أكثر من 20 دراسة منشورة، معظمها صغيرة وأولية، في علاقة التأريض بالإيقاع اليومي ومؤشرات الالتهاب والجهاز العصبي اللاإرادي.',
     hero_btn: 'استكشف العلم →',
-    stat_clinical: 'دراسات منشورة',
+    stat_clinical: 'دراسات تمت مراجعتها',
     stat_profiles: 'ملفات الاستخدام',
     stat_systems: 'أنظمة الجسم',
     stat_techniques: 'تقنيات الاختراق البيولوجي',
@@ -1387,7 +1393,7 @@ const translations = {
     mech_circadian: 'الإيقاع الحيوي',
     mech_nervous: 'الجهاز العصبي',
     mech_inflammation: 'الالتهاب الجهازي',
-    section_tag_benefits: 'فوائد محددة',
+    section_tag_benefits: 'ما تمت دراسته',
     section_title_systems: 'أنظمة الجسم',
     section_desc_systems: 'ما الذي استكشفته الأبحاث الأولية في كل من الأجهزة الفسيولوجية الرئيسية الثمانية. مرّر أفقيًا لمشاهدته.',
     section_tag_research: 'البحث المراجع من النظراء',

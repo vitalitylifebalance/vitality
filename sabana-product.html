@@ -607,6 +607,7 @@
 .lang-switch a:hover{color:#29B6F6}
 </style>
     <script defer src="/attribution.js?v=1"></script>
+    <script defer src="/cesta.js?v=1"></script>
 <script defer src="/consent.js?v=2"></script>
     <link rel="preload" as="image" href="/img/tienda/opt/sabana-grounding-plata-800.webp" fetchpriority="high">
 <style id="VT-TEXTADJUST">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>
@@ -702,7 +703,7 @@
     <li><a href="/grounding-vitality">Grounding</a></li>
     <li class="lang-selector"><button type="button" class="lang-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Seleccionar idioma"><span class="globe-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.7 2.6 4.3 6 4.3 9s-1.6 6.4-4.3 9c-2.7-2.6-4.3-6-4.3-9s1.6-6.4 4.3-9z"/></svg></span><span class="lang-code">ES</span><svg class="chevron" width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 3.5L5 6.5L8 3.5"/></svg></button><div class="lang-dropdown" role="menu"><span class="lang-option active" role="menuitem" aria-current="true"><span class="flag">🇪🇸</span><span class="lang-name">Español</span><span class="check-mark">&#10003;</span></span><a class="lang-option" role="menuitem" href="/en/grounding-sheet"><span class="flag">🇬🇧</span><span class="lang-name">English</span><span class="check-mark"></span></a><a class="lang-option" role="menuitem" href="/fr/drap-mise-a-la-terre"><span class="flag">🇫🇷</span><span class="lang-name">Français</span><span class="check-mark"></span></a><a class="lang-option" role="menuitem" href="/de/erdungs-bettlaken"><span class="flag">🇩🇪</span><span class="lang-name">Deutsch</span><span class="check-mark"></span></a><a class="lang-option" role="menuitem" href="/pt/lencol-aterramento"><span class="flag">🇵🇹</span><span class="lang-name">Português</span><span class="check-mark"></span></a></div></li>
   </ul>
-  <a href="/#productos" class="nav-cta" onclick="goCheckout(event)">Comprar</a>
+  <a href="https://tienda.vitalitylifebalance.com/cart/58264757272920:1" class="nav-cta" onclick="goCheckout(event)" onauxclick="if(event.button===1)goCheckout(event)">Comprar</a>
 </nav>
 
 <div class="breadcrumb">
@@ -775,10 +776,10 @@
 
     <div class="urgency-block">
       <div class="urgency-stock"><span class="urgency-dot"></span><span>Incluye <strong>cable, adaptador y comprobante de red</strong> — listo para usar</span></div>
-      <div class="urgency-ship"><span>🚚</span><span><strong>Envío gratis</strong> a Península · Devolución en <strong>14 días</strong></span></div>
+      <div class="urgency-ship"><span>🚚</span><span><strong>Envío gratis</strong> a Península · <strong>14 días</strong> para comunicar el desistimiento</span></div>
     </div>
-    <p style="font-size:0.72rem;color:var(--text2);line-height:1.5;padding:0.6rem 0.8rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:4px;">Derecho de desistimiento: Dispones de 14 días naturales desde la recepción del producto para devolverlo sin necesidad de justificación. <a href="/envios-devoluciones" style="color:var(--cyan);text-decoration:underline">Ver política completa →</a></p>
-    <a href="#" id="buyBtn" class="btn-buy" onclick="goCheckout(event)">
+    <p style="font-size:0.72rem;color:var(--text2);line-height:1.5;padding:0.6rem 0.8rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:4px;">Puedes comunicarnos tu desistimiento sin justificarlo durante los 14 días naturales siguientes a la recepción y tendrás otros 14 días naturales desde esa comunicación para devolver el producto. En caso de desistimiento, el coste del envío de vuelta corre a tu cargo; consulta las condiciones completas y tus derechos si el producto presenta una falta de conformidad. <a href="/envios-devoluciones" style="color:var(--cyan);text-decoration:underline">Ver política completa →</a></p>
+    <a href="https://tienda.vitalitylifebalance.com/cart/58264757272920:1" id="buyBtn" class="btn-buy" onclick="goCheckout(event)" onauxclick="if(event.button===1)goCheckout(event)">
       <span>Comprar ahora</span>
     </a>
     <a href="#testimonios" class="vt-mini" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;margin-top:0.4rem;text-decoration:none;font-size:0.78rem;color:var(--text2);"><span style="color:#F59E0B;letter-spacing:1px">★★★★★</span> 5,0 en Google · 11 reseñas de clientes ↓</a>
@@ -893,7 +894,7 @@
     <summary>Envío, devolución y garantía</summary>
     <div class="vtspec-body"><ul>
       <li>Envío gratis a Península</li>
-      <li>14 días de devolución desde que lo recibes</li>
+      <li>14 días para comunicar el desistimiento desde que lo recibes; otros 14 desde el aviso para devolverlo</li>
       <li>Garantía legal de 3 años</li>
     </ul>
     <p>Si al recibirla tienes cualquier duda con el montaje o los comprobadores, escríbenos y te guiamos paso a paso.</p></div>
@@ -940,7 +941,7 @@
         <a class="vtb-btn" href="https://tienda.vitalitylifebalance.com/cart/58280534638936:1">Añadir el pack</a>
       </div>
     </div>
-    <p class="vtb-note">IVA incluido · Envío gratis a Península · Devolución en 14 días. El ahorro se calcula sobre los precios actuales de los dos productos por separado.</p>
+    <p class="vtb-note">IVA incluido · Envío gratis a Península · 14 días para comunicar el desistimiento. El ahorro se calcula sobre los precios actuales de los dos productos por separado.</p>
   </div>
 </section>
 <!-- VT-BUNDLE:end -->
@@ -997,11 +998,11 @@
       <div class="vtventa-obj"><h3>¿Aguanta los lavados?</h3><p>A máquina, 30 °C como máximo, con jabón en polvo, sin suavizante ni lejía y secado al aire. El suavizante deja una película sobre la plata: es la causa más habitual de que un textil conductor deje de conducir. Con esos cuidados, la conductividad se mantiene lavado tras lavado.</p></div>
       <div class="vtventa-obj"><h3>¿Por qué plata y no acero inoxidable?</h3><p>Porque conduce mucho mejor desde el primer uso: unos 63×10⁶ S/m la plata frente a unos 1,4×10⁶ S/m del acero 316L. El acero es más barato y no se sulfura; nosotros preferimos la conductividad inicial y la biocompatibilidad de la plata, y lo contamos con los números delante. <a href="/plata-vs-acero-grounding">La comparación completa</a>.</p></div>
       <div class="vtventa-obj"><h3>¿Es seguro estar conectado toda la noche?</h3><p>El cable va al pin de tierra del enchufe, nunca a los dos polos de corriente. No introduce electricidad en el tejido: iguala el potencial del cuerpo con el de la tierra del edificio, el mismo principio que la carcasa metálica de cualquier electrodoméstico. Incluye comprobador para que lo verifiques tú mismo.</p></div>
-      <div class="vtventa-obj"><h3>¿Y si al final no es para mí?</h3><p>Tienes 14 días naturales desde que lo recibes para devolverlo sin justificar nada, y la garantía legal de conformidad de 3 años. El envío a España peninsular es gratis y el pedido sale en 24–48 h laborables. <a href="/envios-devoluciones">Condiciones completas</a>.</p></div>
+      <div class="vtventa-obj"><h3>¿Y si al final no es para mí?</h3><p>Tienes 14 días naturales desde que lo recibes para comunicar el desistimiento sin justificarlo y otros 14 días naturales desde ese aviso para devolver el producto, además de la garantía legal de conformidad de 3 años. El envío a España peninsular es gratis y el pedido sale en 24–48 h laborables. <a href="/envios-devoluciones">Condiciones completas</a>.</p></div>
     </div>
     <p class="vtventa-founder">Vitality no nació en un laboratorio, sino en la lucha personal de alguien que se negó a rendirse. Lucas pasó tres años buscando respuestas que nadie le daba y acabó en la bioelectricidad; de ahí salió cada producto de la marca. <a href="/quienes-somos">Su historia, entera</a>.</p>
     <a class="vtventa-cta" href="#comprar">Elegir talla y comprar · desde 99,99 €</a>
-    <p class="vtventa-note">IVA incluido · Envío gratis a España peninsular · Sale en 24–48 h laborables · 14 días para devolverlo sin dar explicaciones · Garantía legal de 3 años · Advanced Biohacking S.L., Madrid.</p>
+    <p class="vtventa-note">IVA incluido · Envío gratis a España peninsular · Sale en 24–48 h laborables · 14 días para comunicar el desistimiento sin dar explicaciones · Garantía legal de 3 años · Advanced Biohacking S.L., Madrid.</p>
   </div>
 </section>
 <!-- VT-VENTA:end -->
@@ -1074,7 +1075,7 @@
     <div class="vt-carousel">
       <button class="vt-nav vt-prev" aria-label="Anterior">&#8592;</button>
       <button class="vt-nav vt-next" aria-label="Siguiente">&#8594;</button>
-      <div class="vt-grid" data-vt-drift>
+      <div class="vt-grid" data-vt-drift tabindex="0" role="region" aria-label="Testimonios">
       <div class="vt-video">
         <div class="vt-video-badge">Sábanas Grounding</div>
         <video src="testimonio-sabanas.mp4#t=0.001" playsinline preload="metadata"></video>
@@ -1175,6 +1176,94 @@ Después de varios usos y lavados siguen manteniendo la suavidad, lo que tambié
 </section>
 <!-- VT-TESTIMONIOS:end -->
 
+<!-- VT-ATLAS:start -->
+<section class="vatlas" id="cuerpo-grounding" style="--n:5" aria-labelledby="cuerpo-grounding-h2" data-embed-src="/cuerpo-bioelectrico/?embed=1&modo=grounding">
+<style>
+.vatlas{position:relative;background:var(--bg,#070b10);color:var(--text,#e8f4f8)}
+.vatlas-head{max-width:760px;margin:0 auto;padding:6rem 1.5rem 2rem;text-align:center}
+.vatlas-label{font:600 .72rem/1 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#00BCD4);margin-bottom:1rem}
+.vatlas-head h2{font:600 clamp(1.7rem,4vw,2.6rem)/1.15 'Space Grotesk',sans-serif;margin:0 0 1rem}
+.vatlas-head p{color:var(--text2,#9fb4bd);line-height:1.6;margin:0}
+.vatlas-track{position:relative}
+.vatlas.is-live .vatlas-track{height:calc(var(--n) * 85vh);height:calc(var(--n) * 85svh)}
+.vatlas-sticky{position:sticky;top:80px;height:calc(100vh - 80px);height:calc(100svh - 80px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:1rem;padding:0 clamp(1rem,4vw,4rem);overflow:hidden}
+.vatlas-stage{position:relative;height:min(80svh,780px);border-radius:18px;overflow:hidden;background:#070b10;border:1px solid rgba(72,202,228,.14)}
+.vatlas-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .6s cubic-bezier(.23,1,.32,1)}
+.vatlas.is-ready .vatlas-stage iframe{opacity:1}
+.vatlas-loading{position:absolute;inset:0;display:grid;place-items:center;font:500 .8rem 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(72,202,228,.7);transition:opacity .4s}
+.vatlas.is-ready .vatlas-loading{opacity:0;pointer-events:none}
+.vatlas-cards{position:relative;min-height:34rem}
+.vatlas-card{position:absolute;inset:0 0 auto 0;padding:1.6rem 1.6rem 1.4rem;border-radius:16px;background:rgba(10,16,22,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(72,202,228,.2);opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .45s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1)}
+.vatlas-card.is-active{opacity:1;transform:none;pointer-events:auto}
+.vatlas-card .vatlas-step{font:600 .7rem 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#00BCD4)}
+.vatlas-card h3{font:600 1.35rem/1.2 'Space Grotesk',sans-serif;margin:.5rem 0 .8rem}
+.vatlas-card p{margin:0 0 .7rem;line-height:1.55;font-size:.95rem;color:var(--text,#e8f4f8)}
+.vatlas-card .vatlas-cite{font-size:.76rem;line-height:1.5;color:var(--text2,#9fb4bd)}.vatlas-card .vatlas-cite a{text-decoration:none;border-bottom:1px solid rgba(79,195,247,.35)}.vatlas-card .vatlas-note{font-size:.84rem;line-height:1.5;color:var(--text2,#9fb4bd);border-top:1px solid rgba(255,255,255,.08);padding-top:.65rem;margin:.75rem 0 0}.vatlas-card .vatlas-vip{border-top:1px solid rgba(255,255,255,.08);padding-top:.7rem;margin:.75rem 0 0;font-size:.88rem;color:var(--text,#e8f4f8)}
+
+.vatlas-card a{color:var(--cyan2,#4FC3F7)}
+.vatlas-dots{position:absolute;left:0;right:0;top:calc(34rem + .6rem);display:flex;gap:.5rem}
+.vatlas-dots i{width:26px;height:3px;border-radius:2px;background:rgba(255,255,255,.14);transition:background .3s,width .45s cubic-bezier(.23,1,.32,1)}
+.vatlas-dots i.is-active{background:var(--cyan,#00BCD4);width:46px}
+.vatlas-foot{max-width:760px;margin:0 auto;padding:1.5rem 1.5rem 5rem;text-align:center;font-size:.8rem;line-height:1.6;color:var(--text2,#9fb4bd)}
+.vatlas-foot a{color:var(--cyan2,#4FC3F7)}
+/* sin JS / sin scroll-jacking: tarjetas apiladas, sin iframe */
+.vatlas:not(.is-live) .vatlas-sticky{display:block;height:auto;padding:0 1.5rem}
+.vatlas:not(.is-live) .vatlas-stage{display:none}
+.vatlas:not(.is-live) .vatlas-cards{min-height:0;display:grid;gap:1rem;max-width:760px;margin:0 auto}
+.vatlas:not(.is-live) .vatlas-card{position:static;opacity:1;transform:none;pointer-events:auto}
+.vatlas:not(.is-live) .vatlas-dots{display:none}
+@media (max-width:860px){
+ /* cabecera fija (~80px) + barra de compra fija (~70px) de la ficha: la tarjeta larga hace scroll dentro en vez de cortarse */
+ .vatlas-sticky{top:80px;height:calc(100vh - 150px);height:calc(100svh - 150px);grid-template-columns:1fr;grid-template-rows:minmax(0,22svh) minmax(0,1fr);align-content:start;padding:.6rem 1rem 0;gap:.6rem}
+ .vatlas-stage{height:22svh}
+ .vatlas-cards{min-height:0;height:100%}
+ .vatlas-card{max-height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:.9rem 1rem .8rem}
+ .vatlas-dots{display:none}
+ .vatlas-card h3{font-size:1.05rem;margin:.3rem 0 .45rem}
+ .vatlas-card p{font-size:.78rem;line-height:1.4;margin-bottom:.4rem}.vatlas-card .vatlas-note,.vatlas-card .vatlas-vip{font-size:.74rem;margin-top:.45rem;padding-top:.4rem}
+ .vatlas-card .vatlas-vip{margin-top:.55rem;padding-top:.55rem;font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){.vatlas-card,.vatlas-dots i,.vatlas-stage iframe{transition:none}}
+</style>
+  <div class="vatlas-head"><div class="vatlas-label">Grounding · sábana con hilo de plata</div><h2 id="cuerpo-grounding-h2">Duermes conectado a la Tierra. Esto es lo que midieron los estudios.</h2><p>Lo que midieron los estudios publicados, sistema a sistema, con sus cifras y sus límites. El cuerpo 3D es ilustrativo: lo que se ilumina señala el tema de cada tarjeta, no un efecto del producto. Desliza para recorrerlo.</p></div>
+  <div class="vatlas-track"><div class="vatlas-sticky">
+    <div class="vatlas-stage"><div class="vatlas-loading" aria-hidden="true">Cargando anatomía…</div>
+      <iframe aria-label="Anatomía humana en 3D con pulsos eléctricos ilustrativos" tabindex="-1"></iframe></div>
+    <div class="vatlas-cards" aria-live="polite">
+<article class="vatlas-card is-active" data-step="0"><div class="vatlas-step">1 · Conexión</div><h3>Tu cuerpo, al potencial de la Tierra</h3><p>Descalzo sobre la hierba, el cuerpo queda al mismo potencial eléctrico que el suelo. La sábana hace lo mismo en la cama: el hilo de plata se conecta por cable a la toma de tierra del enchufe. En voluntarios, conectar un conductor a la piel bajó el potencial eléctrico del cuerpo hasta unos −200 mV y volvió a su valor al desconectar. La corriente que circula es de nanoamperios, demasiado pequeña para notarla.</p><div class=vatlas-cite><a href="https://doi.org/10.1155/2012/291541" target="_blank" rel="noopener nofollow">Chevalier et al., J Environ Public Health, 2012</a> · <a href="https://doi.org/10.1089/acm.2010.0683" target="_blank" rel="noopener nofollow">Sokal y Sokal, J Altern Complement Med, 2012</a> · <a href="https://doi.org/10.1016/j.jcm.2014.10.001" target="_blank" rel="noopener nofollow">Chamberlin et al., J Chiropr Med, 2014</a></div></article>
+<article class="vatlas-card" data-step="1"><div class="vatlas-step">2 · Sistema nervioso y hormonal</div><h3>Cortisol nocturno más bajo y un ritmo más natural</h3><p>En un piloto sin grupo placebo descrito, 12 personas con quejas de sueño y estrés durmieron 8 semanas sobre una funda conductora conectada a tierra: el cortisol en saliva bajó de forma significativa durante la noche y el perfil de 24 horas se acercó al ritmo natural. Casi todos informaron de dormir mejor y de menos estrés.</p><p>En otro estudio, doble ciego, 40 adultos pasaron una hora en un sillón conductor: el estado de ánimo positivo mejoró en los conectados a tierra y no en el grupo con conexión simulada.</p><div class=vatlas-cite><a href="https://doi.org/10.1089/acm.2004.10.767" target="_blank" rel="noopener nofollow">Ghaly y Teplitz, J Altern Complement Med, 2004</a> · <a href="https://doi.org/10.2466/06.PR0.116k21w5" target="_blank" rel="noopener nofollow">Chevalier, Psychol Rep, 2015</a></div></article>
+<article class="vatlas-card" data-step="2"><div class="vatlas-step">3 · Sangre y vasos</div><h3>Glóbulos rojos con más carga y menos agregados</h3><p>En 10 adultos sanos, dos horas conectados a tierra aumentaron el potencial zeta de los glóbulos rojos (su carga eléctrica superficial) una media de 2,70 veces en todas las muestras, y redujeron de forma significativa la agregación de estas células. Con más carga, los glóbulos se repelen entre sí. Los autores deducen de ello una sangre menos viscosa, aunque la viscosidad no se midió. Son medidas de laboratorio sobre muestras de sangre, no resultados clínicos.</p><div class=vatlas-cite><a href="https://doi.org/10.1089/acm.2011.0820" target="_blank" rel="noopener nofollow">Chevalier et al., J Altern Complement Med, 2013</a></div></article>
+<article class="vatlas-card" data-step="3"><div class="vatlas-step">4 · Músculos</div><h3>Recuperar mientras duermes: menos daño muscular, menos pérdida de fuerza</h3><p>Ensayo aleatorizado y triple ciego con 22 voluntarios tras una carrera cuesta abajo intensa: quienes durmieron conectados a tierra durante 10 días perdieron menos salto y menos fuerza isométrica, y su creatina quinasa (marcador de daño muscular) subió menos que en el grupo con conexión simulada. En un análisis preliminar de 4 participantes, tres marcadores de inflamación asociados al daño muscular (IP-10, MIP-1α y sP-selectina) fueron menores.</p><p>En un ensayo doble ciego de 6 semanas, 16 masajistas que trabajaron y durmieron conectados a tierra informaron de más energía y función física y menos fatiga que en las semanas sin conexión; parte del efecto seguía un mes después.</p><div class=vatlas-cite><a href="https://doi.org/10.3389/fphys.2019.00035" target="_blank" rel="noopener nofollow">Müller et al., Front Physiol, 2019</a> · <a href="https://doi.org/10.1016/j.explore.2018.10.001" target="_blank" rel="noopener nofollow">Chevalier et al., Explore, 2019</a></div></article>
+<article class="vatlas-card" data-step="4"><div class="vatlas-step">5 · Resumen</div><h3>Lo que registraron al conectar a tierra</h3><p>Cortisol nocturno más bajo, glóbulos rojos menos agregados, menos marcador de daño muscular y menos pérdida de rendimiento tras el esfuerzo, más energía y mejor ánimo: eso registraron cinco de estos estudios en personas conectadas a tierra, tres de ellos mientras dormían.</p><p>Son estudios pequeños, dos de ellos piloto, y parte de ellos de autores con vínculos con empresas del sector. Ninguno evalúa los textiles de Vitality. La sábana se basa en el mismo principio que siguieron: el contacto conductor con la tierra mientras duermes.</p><p class="vatlas-vip">La sábana Grounding de Vitality lleva hilo de plata, analizado en laboratorio como plata (Ag), y se conecta a la toma de tierra del enchufe con el cable y el comprobante incluidos. Sin baterías ni electricidad: solo el contacto conductor con la Tierra, toda la noche.</p><p class="vatlas-note">Los textiles de Vitality no son productos sanitarios y no sustituyen el consejo de un profesional sanitario.</p></article>
+      <div class="vatlas-dots" aria-hidden="true"><i class=is-active></i><i></i><i></i><i></i><i></i></div>
+    </div></div></div>
+<script>(function(){
+  var sec=document.getElementById('cuerpo-grounding'),frame=sec&&sec.querySelector('iframe'),track=sec&&sec.querySelector('.vatlas-track');
+  if(!sec||!frame||!track||!('IntersectionObserver' in window))return;
+  var cards=[].slice.call(sec.querySelectorAll('.vatlas-card')),dots=[].slice.call(sec.querySelectorAll('.vatlas-dots i')),dotsBox=sec.querySelector('.vatlas-dots');
+  var N=cards.length,step=-1,listening=false,loaded=false,origin=location.origin,pending=0,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function send(){if(listening&&frame.contentWindow)frame.contentWindow.postMessage({vl:'p',p:pending},origin);}
+  function onScroll(){
+    var r=track.getBoundingClientRect(),span=Math.max(1,r.height-innerHeight),prog=Math.min(1,Math.max(0,-r.top/span));
+    /* continuous progress: card i is centred at p=i */
+    pending=Math.min(N-1,Math.max(0,prog*N-.5));
+    var n=Math.min(N-1,Math.floor(prog*N));
+    if(n!==step){step=n;cards.forEach(function(c,i){c.classList.toggle('is-active',i===n);});dots.forEach(function(d,i){d.classList.toggle('is-active',i===n);});if(dotsBox)dotsBox.style.top=(cards[n].offsetHeight+10)+'px';}
+    send();
+  }
+  var ticking=false;addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;onScroll();});}},{passive:true});
+  addEventListener('message',function(e){
+    if(e.origin!==origin||e.source!==frame.contentWindow||!e.data)return;
+    if(e.data.vl==='listening'){listening=true;send();}
+    if(e.data.vl==='error'){sec.classList.remove('is-live');return;}
+    if(e.data.vl==='ready'){sec.classList.add('is-ready');listening=true;send();}
+  });
+  function load(){if(loaded)return;loaded=true;frame.src=sec.getAttribute('data-embed-src');}
+  new IntersectionObserver(function(es){if(es[0].isIntersecting){load();}},{rootMargin:'700px 0px'}).observe(sec);
+  sec.classList.add('is-live');onScroll();
+})();</script>
+</section>
+<!-- VT-ATLAS:end -->
 <section class="desc-section">
   <div class="desc-grid">
     <div>
@@ -1575,6 +1664,9 @@ function vtSharePage(){
     <a href="/legal">Legal</a>
   </div>
 </footer>
+<!-- VT-ATLAS-FOOT:start -->
+<div class="vatlas-legal" style="max-width:900px;margin:0 auto;padding:1.4rem 1.5rem 0;font-size:.72rem;line-height:1.7;color:#6a7d8a;text-align:center"><style>.vatlas-legal a{color:#7a8f99}</style><p style="margin:0">Visualización anatómica ilustrativa. Los pulsos luminosos son un efecto visual: no representan una medición ni el recorrido real de ninguna corriente por el cuerpo. Las zonas iluminadas señalan las partes del cuerpo relacionadas con lo que estudia cada tarjeta, no un efecto del producto sobre ellas. Ninguno de los estudios citados evalúa los textiles de Vitality, y algunos de sus autores declaran vínculos con empresas del sector: son observaciones que merecen más investigación, no pruebas de que un producto funcione. Los textiles de Vitality no son productos sanitarios y no sustituyen el consejo de un profesional sanitario.</p></div>
+<!-- VT-ATLAS-FOOT:end -->
 <!-- VT-PREFSRC:start -->
 <style>.vt-prefsrc-band{display:flex;justify-content:center;padding:0.4rem 1rem 1.6rem}.vt-prefsrc{display:inline-flex;align-items:center;gap:0.55rem;min-height:44px;padding:0.55rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,0.16);background:rgba(255,255,255,0.04);color:inherit;font-size:0.82rem;line-height:1.3;text-decoration:none;text-align:left;transition:border-color .2s,background .2s}.vt-prefsrc svg{flex-shrink:0;color:#4FC3F7}.vt-prefsrc:hover{border-color:#4FC3F7;background:rgba(255,255,255,0.07)}.vt-prefsrc:focus-visible{outline:2px solid #4FC3F7;outline-offset:3px}@media(max-width:768px){.vt-prefsrc-band{padding-bottom:6.5rem}body:has(#vtShareWa) .vt-prefsrc-band{padding-bottom:14rem}}</style>
 <div class="vt-prefsrc-band"><a class="vt-prefsrc" href="https://www.google.com/preferences/source?q=vitalitylifebalance.com" target="_blank" rel="noopener" data-prefsrc="vitalitylifebalance.com"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.13l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg><span>Añade Vitality a tus fuentes preferidas en Google</span></a></div>
@@ -1591,9 +1683,32 @@ const variants = {
 };
 let sel = { size: 'Single', color: 'White', silver: '5%' };
 
+function selectedPurchaseVariant() {
+  return variants[`${sel.size}/${sel.color}/${sel.silver}`];
+}
+function syncPurchaseLinks(variant) {
+  const previousUrl = new URL(document.getElementById('buyBtn').href || window.location.href);
+  const url = variant ? `https://tienda.vitalitylifebalance.com/cart/${variant.id}:1${previousUrl.search}` : null;
+  document.querySelectorAll('#buyBtn, .nav-cta[onclick="goCheckout(event)"]').forEach(link => {
+    delete link.dataset.vlbcPath;
+    if (variant) {
+      link.href = url;
+      link.dataset.variantId = variant.id;
+      link.removeAttribute('aria-disabled');
+      link.removeAttribute('tabindex');
+    } else {
+      link.removeAttribute('href');
+      delete link.dataset.variantId;
+      link.setAttribute('aria-disabled', 'true');
+      link.setAttribute('tabindex', '-1');
+    }
+  });
+  document.querySelectorAll('.sb-btn').forEach(button => { button.disabled = !variant; });
+}
 function updateVariant() {
   const key = `${sel.size}/${sel.color}/${sel.silver}`;
   const v = variants[key];
+  syncPurchaseLinks(v);
   const priceEl = document.getElementById('priceDisplay');
   const buyBtn = document.getElementById('buyBtn');
   priceEl.classList.remove('price-anim');
@@ -1640,11 +1755,17 @@ function selectSilver(btn, val) {
   updateVariant();
 }
 function goCheckout(e) {
-  e.preventDefault();
-  const id = document.getElementById('buyBtn').dataset.variantId || '58264757272920';
-  window.location.href = (window.vlbCart || String)(`https://tienda.vitalitylifebalance.com/cart/${id}:1`);
+  const variant = selectedPurchaseVariant();
+  syncPurchaseLinks(variant);
+  if (!variant) {
+    e.preventDefault();
+    return;
+  }
+  const link = e.currentTarget || document.getElementById('buyBtn');
+  link.href = (window.vlbCart || String)(`https://tienda.vitalitylifebalance.com/cart/${variant.id}:1`);
+  // Keep native link activation, including keyboard, Cmd/Ctrl-click and new tabs.
 }
-document.getElementById('buyBtn').dataset.variantId = '58264757272920';
+updateVariant();
 function setImg(thumb, src) {
   document.getElementById('mainImg').src = src;
   document.querySelectorAll('.gallery-thumb').forEach(t => t.classList.remove('active'));

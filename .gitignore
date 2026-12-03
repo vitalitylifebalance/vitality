@@ -13,3 +13,6 @@ SEO-KEYWORDS.md
 
 # Borradores de articulos — se publican via publish.py, nunca directamente
 drafts/
+
+# 19-nov-2026: modelos 3D del atlas (35 MB de binarios) van solo por deploy directo, no al repo
+cuerpo-bioelectrico/models/

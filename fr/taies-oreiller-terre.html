@@ -575,9 +575,11 @@
 .lang-switch a:hover{color:#29B6F6}
 </style>
     <script defer src="/attribution.js?v=1"></script>
+    <script defer src="/cesta.js?v=1"></script>
 <script defer src="/consent.js?v=2"></script>
 <style id="VT-TEXTADJUST">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>
 <style id="VT-MEDIA600-PARITY">@media(max-width:600px){[style*="grid-template-columns:repeat(4,1fr)"]{grid-template-columns:1fr 1fr!important}[style*="grid-template-columns:repeat(3,1fr)"]{grid-template-columns:1fr!important}}@media(max-width:600px){.vtb-row{flex-direction:column;align-items:flex-start}.vtb-btn{width:100%}}</style>
+<style id="VT-GALLERY-MOBILE">@media(max-width:900px){.product-section .gallery{position:static}}</style>
 </head>
 <body>
 <div class="cursor-dot" id="cDot"></div>
@@ -820,7 +822,7 @@
     <div class="vt-carousel">
       <button class="vt-nav vt-prev" aria-label="Précédent">&#8592;</button>
       <button class="vt-nav vt-next" aria-label="Suivant">&#8594;</button>
-      <div class="vt-grid" data-vt-drift>
+      <div class="vt-grid" data-vt-drift tabindex="0" role="region" aria-label="Témoignages">
       <div class="vt-card">
         <div class="vt-card-top">
           <div class="vt-avatar">GP</div>

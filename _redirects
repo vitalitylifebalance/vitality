@@ -58,3 +58,34 @@
 /tienda/* / 301
 /carrito/* / 301
 /blog/* /vitality-research 301
+
+# 30-oct-2026: el email D0 del Lead Magnet (n8n EgSWdLE3RSWKPbPt) enlaza /guia-grounding-pdf y daba 404. 5-nov-2026: ya existe el PDF real (guia-grounding-30-dias.pdf, 6 págs., compliance OK)
+/guia-grounding-pdf /guia-grounding-30-dias.pdf 302
+
+# 5-nov-2026 (escalada legal 2-nov, opción B de Lucas): el slug dejaba de reflejar el titular de compliance
+/remedios-naturales-para-el-insomnio-y-earthing /earthing-y-descanso-nocturno 301
+/remedios-naturales-para-el-insomnio-y-earthing.html /earthing-y-descanso-nocturno 301
+
+# 19-nov-2026: aviso GSC «No se ha encontrado (404)». Medido con Search Analytics (16 meses): 16 URL del
+# WordPress antiguo que Google sigue rastreando y morían en 404. Cada una aterriza en contenido vivo.
+/contacto/* / 301
+/politica-privacidad/* /legal 301
+/politica-de-cookies-ue/* /legal 301
+/terminos-y-condiciones/* /legal 301
+/vipassannas/* /vipassanna-product 301
+/investigacion/* /vitality-research 301
+/investigaciones/* /vitality-research 301
+/author/* /quienes-somos 301
+/homepage/* / 301
+/la-conexion-a-tierra-ayuda-con-la-artritis/* /beneficios-del-grounding-earthing-guia-completa 301
+/puede-la-conexion-a-tierra-ayudarte-a-manejar-las-migranas-un-metodo-natural-y-sin-farmacos/* /beneficios-del-grounding-earthing-guia-completa 301
+/testimonial/* / 301
+/parcel-panel/* / 301
+/scroll_web/* / 301
+
+# 19-nov-2026: informe «No se ha encontrado (404)» de Search Console (lista real del informe, no de Analytics):
+# versiones por idioma de envíos y devoluciones que Google construyó a partir de la ruta española.
+/en/envios-devoluciones* /en/shipping-returns 301
+/de/envios-devoluciones* /de/versand-rueckgabe 301
+/fr/envios-devoluciones* /fr/livraison-retours 301
+/pt/envios-devoluciones* /pt/envios-devolucoes 301

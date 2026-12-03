@@ -4,6 +4,19 @@
   var KEY = 'vlb_consent';
   var GA_ID = 'G-DZL9017H4F';
   var CLARITY_ID = 'wugidtdmbx';
+
+  /* Dispositivo interno (propietario): /?interno=1 lo marca en este navegador, /?interno=0 lo desmarca.
+     GA4 recibe traffic_type=internal (filtro «Internal Traffic» de GA4) y Clarity no se carga. */
+  var INTERNAL_KEY = 'vlb_internal';
+  var internalParam = /[?&]interno=([01])(?:&|$)/.exec(location.search);
+  try {
+    if (internalParam) {
+      if (internalParam[1] === '1') { localStorage.setItem(INTERNAL_KEY, '1'); }
+      else { localStorage.removeItem(INTERNAL_KEY); }
+    }
+  } catch (e) {}
+  var isInternalDevice = false;
+  try { isInternalDevice = localStorage.getItem(INTERNAL_KEY) === '1'; } catch (e) {}
   var lang = (document.documentElement.lang || 'es').slice(0, 2).toLowerCase();
 
   var T = {
@@ -25,6 +38,7 @@
       analytics_storage: isGranted ? 'granted' : 'denied',
       ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
     });
+    if (isInternalDevice) { gtag('set', { traffic_type: 'internal' }); }
     gtag('js', new Date());
     gtag('config', GA_ID, { linker: { domains: ['vitalitylifebalance.com', 'tienda.vitalitylifebalance.com', 'account.vitalitylifebalance.com'] } });
     var s = document.createElement('script');
@@ -40,6 +54,7 @@
   }
 
   function loadClarity() {
+    if (isInternalDevice) { return; }
     (function (c, l, a, r, i, tt, y) {
       c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
       tt = l.createElement(r); tt.async = 1; tt.src = 'https://www.clarity.ms/tag/' + i;
